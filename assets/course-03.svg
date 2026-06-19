@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" rx="55" fill="#f43f5e"/>
+<rect x="70" y="85" width="460" height="310" rx="35" fill="#fff"/>
+<rect x="95" y="115" width="410" height="250" rx="28" fill="#a855f7"/>
+<text x="112" y="275" font-family="Impact,Arial Black,sans-serif" font-size="90" fill="#fde047" stroke="#000" stroke-width="7">MEME</text>
+<text x="145" y="395" font-family="Impact,Arial Black,sans-serif" font-size="80" fill="#fff" stroke="#000" stroke-width="6">PACK</text>
+<text x="95" y="535" font-family="Impact,Arial Black,sans-serif" font-size="45" fill="#111827">Funny Assets</text>
+</svg>

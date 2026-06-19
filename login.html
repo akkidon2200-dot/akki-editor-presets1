@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Rihan Courses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="icon-btn" href="index.html">←</a>
+      <a class="icon-btn" href="index.html#courses">⌕</a>
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="assets/dp-photo.jpg" alt="Profile photo">
+      </a>
+      <span></span>
+      <a href="index.html#cart" class="icon-btn">🛍️</a>
+    </header>
+
+    <section class="section card login-card">
+      <h2>Login</h2>
+      <label>Email</label>
+      <input id="email" type="email" placeholder="Enter your email">
+      <div class="row">
+        <label>Password</label>
+        <a href="#" id="resetPassword">Reset Password</a>
+      </div>
+      <input id="password" type="password" placeholder="Enter your password">
+      <button class="primary" id="loginBtn">Log in</button>
+      <p class="center" id="loginStatus">Demo login page ready.</p>
+      <a class="outline" href="index.html#courses">Back to Courses</a>
+    </section>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

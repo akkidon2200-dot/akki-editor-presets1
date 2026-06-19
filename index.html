@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akki Editor Presets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn">☰</button>
+      <button class="icon-btn" id="searchBtn">⌕</button>
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="assets/dp-photo.jpg" alt="Profile photo">
+      </a>
+      <a href="login.html" class="icon-btn">👤</a>
+      <a href="#cart" class="icon-btn">🛍️</a>
+    </header>
+
+    <nav class="side-menu" id="sideMenu">
+      <a href="index.html">Home</a>
+      <a href="#courses">Presets</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+
+    <section id="home" class="hero card">
+      <video class="hero-video" autoplay muted loop playsinline controls>
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <section id="courses" class="section">
+      <div class="section-head">
+        <h2>Top Presets ✨</h2>
+        <span class="badge">Tap to open</span>
+      </div>
+      <div class="grid" id="courseGrid"></div>
+    </section>
+
+    <section id="about" class="section card info-card">
+      <h2>About Us 🚀</h2>
+      <p>
+        Welcome to <b>Akki Editor</b>, yahan aapko Rihan Cut style editing presets,
+        thumbnail assets, effects aur creative digital resources milenge.
+      </p>
+      <blockquote>
+        “High-quality presets simple, fast aur mobile-friendly hone chahiye.”
+      </blockquote>
+
+      <h3>What We Offer</h3>
+      <div class="features">
+        <div><b>✨ Premium Presets</b><p>Small price me ready-to-use preset packs.</p></div>
+        <div><b>🎬 Editing Assets</b><p>CapCut, Premiere Pro aur mobile editing ke assets.</p></div>
+        <div><b>📱 Mobile Layout</b><p>Website mobile screen par clean dikhegi.</p></div>
+        <div><b>⬇️ Working Download</b><p>Payment ke baad preset download option unlock hota hai.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section card info-card">
+      <h2>Contact Us ✉️</h2>
+      <p>
+        Preset issue, download problem, sponsorship ya business ke liye contact karein.
+      </p>
+      <a class="email-box" id="contactEmail" href="mailto:akkidon2200@gmail.com">✉️ akkiDON2200@gmail.com</a>
+    </section>
+
+    <section id="cart" class="section card empty-cart">
+      <h2>Order summary</h2>
+      <div class="cart-icon">🛒<span>0</span></div>
+      <h3>Your cart is empty!</h3>
+      <a class="small-btn" href="#courses">Shop</a>
+    </section>
+  </div>
+
+  <script src="courses.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" rx="55" fill="#7c3aed"/>
+<circle cx="80" cy="90" r="55" fill="#6d28d9"/><circle cx="520" cy="480" r="90" fill="#6d28d9"/>
+<text x="58" y="250" font-family="Impact,Arial Black,sans-serif" font-size="86" fill="#ff4d00" stroke="#2b0800" stroke-width="7">Coming</text>
+<text x="92" y="360" font-family="Impact,Arial Black,sans-serif" font-size="86" fill="#ffb703" stroke="#2b0800" stroke-width="7">Soon...</text>
+</svg>

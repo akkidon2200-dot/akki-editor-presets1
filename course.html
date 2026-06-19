@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preset Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="icon-btn" href="index.html">←</a>
+      <a class="icon-btn" href="index.html#courses">⌕</a>
+      <a href="index.html" class="logo" aria-label="Home">
+        <img src="assets/dp-photo.jpg" alt="Profile photo">
+      </a>
+      <a href="login.html" class="icon-btn">👤</a>
+      <a href="index.html#cart" class="icon-btn">🛍️</a>
+    </header>
+
+    <main class="course-page card">
+      <div id="courseNotFound" class="not-found" hidden>
+        <h2>Preset not found</h2>
+        <a class="small-btn" href="index.html">Back Home</a>
+      </div>
+
+      <div id="courseContent">
+        <video id="courseVideo" class="course-full-video" controls playsinline poster="assets/dp-photo.jpg"></video>
+        <img id="courseImage" class="course-full-video" src="" alt="Preset image" hidden>
+
+        <div class="tags">
+          <span>PRESET</span><span>₹10</span><span>DOWNLOAD</span>
+        </div>
+
+        <h1 id="courseTitle">Preset Title</h1>
+        <p class="price" id="coursePrice">₹10</p>
+        <p class="course-desc" id="courseDesc"></p>
+
+        <div class="details">
+          <p><b>🎬 Software:</b> <span id="courseSoftware"></span></p>
+          <p><b>📦 Format:</b> Preset + Download</p>
+          <p><b>🔥 Price:</b> ₹10</p>
+        </div>
+
+        <button class="download payment-btn" id="paymentBtn">Pay Now / Scanner खोलो</button>
+
+        <div class="payment-box" id="paymentBox" hidden>
+          <h3>Scan & Pay</h3>
+          <img class="qr-img" id="qrImg" src="" alt="UPI QR scanner">
+          <p class="upi-line"><b>UPI ID:</b> <span id="upiIdText">akeefshaikh@fam</span></p>
+          <p class="amount-line"><b>Amount:</b> <span id="amountText">₹10</span></p>
+          <button class="outline" id="copyUpiBtn">Copy UPI ID</button>
+          <a class="download payment-btn" id="openUpiBtn" href="#" target="_blank">Open UPI App</a>
+        </div>
+
+        <div class="payment-check" id="paymentCheck" hidden>
+          <p><b>Payment complete?</b> Payment karne ke baad niche button dabao, preset download unlock ho jayega.</p>
+          <button class="primary" id="unlockBtn">Payment Done - Unlock Download</button>
+        </div>
+
+        <div class="unlock-box" id="unlockBox" hidden>
+          <p class="success-text">✅ Preset download option unlocked.</p>
+          <p class="password-line" id="passwordLine" hidden><b>Password:</b> <span id="passwordText"></span></p>
+          <a class="download" id="downloadBtn" href="#" target="_blank">Open / Download Preset ⬇️</a>
+        </div>
+
+        <div class="howto">
+          <h3>Preset kaise lena hai?</h3>
+          <p><b>Step 1:</b> “Pay Now / Scanner खोलो” dabao, QR scan karo ya UPI ID copy karo.</p>
+          <p><b>Step 2:</b> Payment ke baad website par wapas aao.</p>
+          <p><b>Step 3:</b> Payment ke baad “Payment Done - Unlock Download” dabao, fir preset download button aa jayega.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="courses.js"></script>
+  <script src="course-page.js"></script>
+</body>
+</html>

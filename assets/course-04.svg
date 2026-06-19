@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" rx="55" fill="#22c55e"/>
+<circle cx="170" cy="210" r="70" fill="#111827"/>
+<circle cx="430" cy="210" r="70" fill="#111827"/>
+<path d="M250 190v170c0 45-35 72-80 55-37-14-44-58-13-82 19-15 49-17 72-4V150h210v210c0 45-35 72-80 55-37-14-44-58-13-82 19-15 49-17 72-4V190z" fill="#111827"/>
+<text x="90" y="470" font-family="Impact,Arial Black,sans-serif" font-size="76" fill="#fff" stroke="#064e3b" stroke-width="7">SOUND</text>
+<text x="82" y="550" font-family="Impact,Arial Black,sans-serif" font-size="58" fill="#fde047" stroke="#064e3b" stroke-width="5">EFFECT PACK</text>
+</svg>
